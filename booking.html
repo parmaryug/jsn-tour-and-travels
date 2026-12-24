@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Book a Vehicle - JSN Tour and Travels</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="site-header"></div>
+
+    <section class="page-hero">
+        <h1>Book a Vehicle</h1>
+        <p>Fill in your trip details. We will confirm your booking on WhatsApp.</p>
+    </section>
+
+    <section class="section">
+        <div class="container booking-layout">
+            <div class="form-box">
+                <form id="booking-form">
+                    <label for="customer-name">Your Name</label>
+                    <input type="text" id="customer-name" required>
+
+                    <label for="phone">Phone Number</label>
+                    <input type="tel" id="phone" pattern="[0-9]{10}" maxlength="10" inputmode="numeric" title="Enter 10 digit phone number" required>
+
+                    <label for="vehicle-select">Select Vehicle</label>
+                    <select id="vehicle-select" required>
+                        <option value="">-- Choose a vehicle --</option>
+                    </select>
+
+                    <label for="booking-date">Travel Date</label>
+                    <input type="date" id="booking-date" required>
+
+                    <label for="number-of-days">Number of Days</label>
+                    <input type="number" id="number-of-days" min="1" max="60" value="1" required>
+
+                    <label for="pickup-location">Pickup Point</label>
+                    <input type="text" id="pickup-location" placeholder="e.g. Surat Railway Station" required>
+
+                    <label for="drop-location">Drop Point</label>
+                    <input type="text" id="drop-location" placeholder="e.g. Matheran" required>
+
+                    <p id="price-estimate"></p>
+                    <p class="toll-note">* Toll tax is not included in the estimated price.</p>
+                    <button type="submit">Book Now</button>
+                </form>
+                <div id="booking-result"></div>
+            </div>
+
+            <div class="summary-card" id="summary"></div>
+        </div>
+    </section>
+
+    <div id="site-footer"></div>
+    <script src="common.js"></script>
+    <script src="booking.js"></script>
+</body>
+</html>

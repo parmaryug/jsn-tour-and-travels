@@ -1,0 +1,9 @@
+Put your 4 vehicle photos in this folder with exactly these names:
+
+  innova.jpg      (Toyota Innova)
+  dzire.jpg       (Maruti Swift Dzire)
+  traveller.jpg   (Force Traveller)
+  ertiga.jpg      (Maruti Suzuki Ertiga)
+
+Landscape photos (wider than tall) look best.
+Until a photo is added, the website shows a "Photo coming soon" box instead.

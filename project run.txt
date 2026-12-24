@@ -1,0 +1,18 @@
+ for vs code :- node server.js
+
+brosers :- localhost:3000/index.html
+
+
+this for seeing the php my admin files 
+
+http://localhost/phpmyadmin/index.php
+
+
+this is the admin dash board
+
+http://localhost:3000/admin.html
+
+
+this is the user page for booking
+
+http://localhost:3000/index.html

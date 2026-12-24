@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Track My Booking - JSN Tour and Travels</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="site-header"></div>
+
+    <section class="page-hero">
+        <h1>Track My Booking</h1>
+        <p>Enter the phone number you used while booking to see your bookings and their status.</p>
+    </section>
+
+    <section class="section">
+        <div class="container">
+            <form id="track-form" class="track-form">
+                <input type="tel" id="track-phone" placeholder="10 digit phone number" pattern="[0-9]{10}" maxlength="10" inputmode="numeric" required>
+                <button type="submit">Track</button>
+            </form>
+            <div id="track-results"></div>
+        </div>
+    </section>
+
+    <div id="site-footer"></div>
+    <script src="common.js"></script>
+    <script src="track.js"></script>
+</body>
+</html>

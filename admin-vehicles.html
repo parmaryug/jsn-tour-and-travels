@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Manage Vehicles - JSN Tour and Travels</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="admin-bar">
+        <div>
+            <h1>Manage Vehicles</h1>
+            <p>Add, remove and change photos of vehicles</p>
+        </div>
+        <div class="actions">
+            <a class="btn btn-light" href="admin.html">Bookings</a>
+            <a class="btn btn-light" href="index.html" target="_blank">View Website</a>
+            <button id="logout-btn" class="btn-light">Logout</button>
+        </div>
+    </div>
+
+    <div class="admin-wrap">
+        <div class="form-box">
+            <h2 class="section-title" style="font-size:20px;">Add a new vehicle</h2>
+            <form id="vehicle-form">
+                <div class="two-col">
+                    <div>
+                        <label for="v-name">Vehicle name</label>
+                        <input type="text" id="v-name" name="name" placeholder="e.g. Toyota Innova Crysta" required>
+                    </div>
+                    <div>
+                        <label for="v-number">Vehicle number</label>
+                        <input type="text" id="v-number" name="vehicle_number" placeholder="e.g. GJ 05 AB 1234">
+                    </div>
+                    <div>
+                        <label for="v-type">Type</label>
+                        <input type="text" id="v-type" name="type" placeholder="e.g. SUV, Sedan, MUV" required>
+                    </div>
+                    <div>
+                        <label for="v-seats">Seats</label>
+                        <input type="number" id="v-seats" name="seats" min="1" max="60" required>
+                    </div>
+                    <div>
+                        <label for="v-price">Price per day (₹)</label>
+                        <input type="number" id="v-price" name="price_per_day" min="1" step="1" required>
+                    </div>
+                    <div>
+                        <label for="v-photo">Photo (JPG, PNG or WEBP, max 5 MB)</label>
+                        <input type="file" id="v-photo" name="photo" accept="image/jpeg,image/png,image/webp">
+                    </div>
+                </div>
+                <button type="submit">Add Vehicle</button>
+            </form>
+            <div id="vehicle-result"></div>
+        </div>
+
+        <h2 class="section-title" style="font-size:20px;margin:30px 0 12px;">All vehicles</h2>
+        <div class="table-wrap">
+            <table>
+                <thead>
+                    <tr>
+                        <th>Photo</th>
+                        <th>Vehicle</th>
+                        <th>Type</th>
+                        <th>Seats</th>
+                        <th>Price / day</th>
+                        <th>Bookings</th>
+                        <th>On website</th>
+                        <th>Action</th>
+                    </tr>
+                </thead>
+                <tbody id="vehicles-body"></tbody>
+            </table>
+        </div>
+        <input type="file" id="photo-input" accept="image/jpeg,image/png,image/webp" style="display:none;">
+    </div>
+
+    <script src="common.js"></script>
+    <script src="admin-vehicles.js"></script>
+</body>
+</html>

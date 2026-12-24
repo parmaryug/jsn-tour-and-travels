@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Admin - JSN Tour and Travels</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="admin-bar">
+        <div>
+            <h1>Admin Dashboard</h1>
+            <p>JSN Tour and Travels - all bookings</p>
+        </div>
+        <div class="actions">
+            <a class="btn btn-light" href="admin-vehicles.html">Manage Vehicles</a>
+            <a class="btn btn-light" href="index.html" target="_blank">View Website</a>
+            <button id="logout-btn" class="btn-light">Logout</button>
+        </div>
+    </div>
+
+    <div class="admin-wrap">
+        <div class="stats" id="stats"></div>
+
+        <div class="admin-tools">
+            <input type="text" id="search" placeholder="Search by name, phone, vehicle or booking ID">
+            <select id="status-filter">
+                <option value="all">All statuses</option>
+                <option value="pending">Pending</option>
+                <option value="confirmed">Confirmed</option>
+                <option value="cancelled">Cancelled</option>
+            </select>
+        </div>
+
+        <div class="table-wrap">
+            <table>
+                <thead>
+                    <tr>
+                        <th>Booking ID</th>
+                        <th>Customer</th>
+                        <th>Phone</th>
+                        <th>Vehicle</th>
+                        <th>Travel Date</th>
+                        <th>Days</th>
+                        <th>Pickup</th>
+                        <th>Drop</th>
+                        <th>Est. Price</th>
+                        <th>Status</th>
+                        <th>Cancel Charge</th>
+                        <th>Action</th>
+                    </tr>
+                </thead>
+                <tbody id="bookings-body"></tbody>
+            </table>
+        </div>
+    </div>
+
+    <script src="common.js"></script>
+    <script src="admin.js"></script>
+</body>
+</html>
